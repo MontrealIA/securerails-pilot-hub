@@ -1,0 +1,11 @@
+{
+  "cycle_hashes": [
+    "82b3c19b8a20ee5859fb93d1a58f7a2be960af2f4e8f90ada630ed1e222c36c9",
+    "36b3a89e16cb6ecede9f9c7da7e2c970afc4ae57fd110e99e13a90839baee3d6",
+    "16c54030ee9b31f447776d2de77bf30789d2d73833c94151748d2cf5640d4a1b",
+    "72d3eeffd9f8ee70e2696e9f4e75369641c4a8c089fae27b7c5af9b68db48a36",
+    "6160445828de55da204172ba48caa1ff8726c7b3aac5c1d9c58aa4f0aacf34fa"
+  ],
+  "final_state_hash": "6160445828de55da204172ba48caa1ff8726c7b3aac5c1d9c58aa4f0aacf34fa",
+  "initial_state_hash": "0bcbcb09b085eb434cb9b3677d73409a7413abb495a4f4b9f7f7ec3debe626c1"
+}
